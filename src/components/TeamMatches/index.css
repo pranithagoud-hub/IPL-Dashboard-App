@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.team-matches-container {
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #0f172a;
+}
+
+.team-banner {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.recent-matches {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+  justify-content: center;
+}
